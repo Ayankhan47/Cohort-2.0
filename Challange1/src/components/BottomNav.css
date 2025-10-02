@@ -1,0 +1,32 @@
+.bottom-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #000000;
+  color: white;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  left: 0; /* To make it span the full width */
+}
+
+.social-media a {
+  margin-right: 15px;
+  color: white;
+}
+
+.social-media a:hover {
+  color: #ddd;
+}
+
+.contact-info {
+    display: flex;
+    gap: 20px;
+}
+
+.contact-info p {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
